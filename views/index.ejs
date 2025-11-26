@@ -1,2 +1,37 @@
-<h1>메인 페이지입니다</h1>
-<p>202401167 신재희</p>
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>클라이언트-서버 요청 실습</title>
+</head>
+<body>
+    <h1>클라이언트-서버 요청 실습</h1>
+
+    <div style="border: 1px solid black; padding: 10px; margin-bottom: 20px;">
+        <h3>1. GET 요청 (검색)</h3>
+        <form action="/search" method="GET">
+            <p>
+                값1 : <input type="text" name="value1" placeholder="예: 사과">
+            </p>
+            <p>
+                값2 : <input type="text" name="value2" placeholder="예: 바나나">
+            </p>
+            <button type="submit">제출 (GET)</button>
+        </form>
+    </div>
+
+    <div style="border: 1px solid black; padding: 10px;">
+        <h3>2. POST 요청 (댓글 작성)</h3>
+        <form action="/submit" method="POST">
+            <p>
+                값1 : <input type="number" name="value1" placeholder="숫자 입력">
+            </p>
+            <p>
+                값2 : <input type="number" name="value2" placeholder="숫자 입력">
+            </p>
+            <button type="submit">POST 요청 보내기</button>
+        </form>
+    </div>
+
+</body>
+</html>
